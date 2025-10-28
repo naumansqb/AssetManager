@@ -36,6 +36,6 @@ public class Asset {
     }
 
     public double getValue(){
-        return 0;
+        return originalCost;
     }
 }

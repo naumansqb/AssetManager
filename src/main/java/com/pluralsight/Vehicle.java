@@ -56,7 +56,7 @@ public class Vehicle extends Asset{
             price = 1000.00;
         }
         if(odometer>100000){
-            if(!makeModel.equalsIgnoreCase("Honda") && !makeModel.equalsIgnoreCase("Toyota")){
+            if(!makeModel.contains("Honda") && !makeModel.contains("Toyota")){
                 price*=.75;
             }
         }
